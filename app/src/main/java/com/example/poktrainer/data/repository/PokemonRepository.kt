@@ -1,15 +1,15 @@
 package com.example.poktrainer.data.repository
 
-import com.example.poketrainer.data.ApiResult
-import com.example.poketrainer.data.remote.PokeApiService
-import com.example.poketrainer.data.remote.dto.PokemonDto
-import com.example.poketrainer.data.remote.dto.StorePokemonRequest
-import com.example.poketrainer.data.remote.dto.UpdatePokemonRequest
-import com.example.poketrainer.data.remote.dto.MessageResponse
+import com.example.poktrainer.data.ApiResult
+import com.example.poktrainer.data.safeApiCall
+import com.example.poktrainer.data.remote.PokeApiService
+import com.example.poktrainer.data.remote.dto.PokemonDto
+import com.example.poktrainer.data.remote.dto.StorePokemonRequest
+import com.example.poktrainer.data.remote.dto.UpdatePokemonRequest
+import com.example.poktrainer.data.remote.dto.MessageResponse
 import kotlinx.coroutines.flow.MutableSharedFlow
 import kotlinx.coroutines.flow.SharedFlow
 import kotlinx.coroutines.flow.asSharedFlow
-
 sealed interface PokemonChange {
     data object Saved : PokemonChange
     data class Released(val id: Int) : PokemonChange

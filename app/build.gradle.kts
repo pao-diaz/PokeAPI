@@ -5,11 +5,11 @@ plugins {
 }
 
 android {
-    namespace = "com.example.poketrainer"
+    namespace = "com.example.poktrainer"
     compileSdk = 35
 
     defaultConfig {
-        applicationId = "com.example.poketrainer"
+        applicationId = "com.example.poktrainer"
         minSdk = 26
         targetSdk = 35
     }

@@ -1,7 +1,7 @@
 package com.example.poktrainer
 
 import android.app.Application
-import com.example.poketrainer.di.AppContainer
+import com.example.poktrainer.di.AppContainer
 
 class PokeTrainerApp : Application() {
 

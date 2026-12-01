@@ -1,6 +1,6 @@
 package com.example.poktrainer.data.remote
 
-import com.example.poketrainer.data.remote.dto.*
+import com.example.poktrainer.data.remote.dto.*
 import retrofit2.http.Body
 import retrofit2.http.DELETE
 import retrofit2.http.GET

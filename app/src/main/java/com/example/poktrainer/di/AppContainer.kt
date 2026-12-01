@@ -1,11 +1,11 @@
 package com.example.poktrainer.di
 
 import android.content.Context
-import com.example.poketrainer.data.local.TokenManager
-import com.example.poketrainer.data.remote.NetworkModule
-import com.example.poketrainer.data.repository.AuthRepository
-import com.example.poketrainer.data.repository.PokemonRepository
-import com.example.poketrainer.data.repository.TrainerRepository
+import com.example.poktrainer.data.local.TokenManager
+import com.example.poktrainer.data.remote.NetworkModule
+import com.example.poktrainer.data.repository.AuthRepository
+import com.example.poktrainer.data.repository.PokemonRepository
+import com.example.poktrainer.data.repository.TrainerRepository
 
 class AppContainer(context: Context) {
 

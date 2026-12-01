@@ -1,6 +1,6 @@
 package com.example.poktrainer.data.remote
 
-import com.example.poketrainer.data.local.TokenManager
+import com.example.poktrainer.data.local.TokenManager
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.runBlocking
 import okhttp3.Interceptor
