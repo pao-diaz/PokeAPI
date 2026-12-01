@@ -1,7 +1,8 @@
 package com.example.poktrainer.data.remote
 
-import com.example.poketrainer.BuildConfig
-import com.example.poketrainer.data.local.TokenManager
+
+import com.example.poktrainer.BuildConfig
+import com.example.poktrainer.data.local.TokenManager
 import okhttp3.OkHttpClient
 import okhttp3.logging.HttpLoggingInterceptor
 import retrofit2.Retrofit

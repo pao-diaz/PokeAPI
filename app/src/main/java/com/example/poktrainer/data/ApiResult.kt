@@ -1,6 +1,6 @@
 package com.example.poktrainer.data
 
-import com.example.poketrainer.data.remote.dto.ApiErrorResponse
+import com.example.poktrainer.data.remote.dto.ApiErrorResponse
 import com.google.gson.Gson
 import retrofit2.HttpException
 import java.io.IOException
