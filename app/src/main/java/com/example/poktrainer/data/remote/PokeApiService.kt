@@ -1,5 +1,4 @@
 package com.example.poktrainer.data.remote
-
 import com.example.poktrainer.data.remote.dto.*
 import retrofit2.http.Body
 import retrofit2.http.DELETE
@@ -8,9 +7,7 @@ import retrofit2.http.PATCH
 import retrofit2.http.POST
 import retrofit2.http.Path
 import retrofit2.http.Query
-
 interface PokeApiService {
-
     @POST("register")
     suspend fun register(
         @Body body: RegisterRequest
@@ -65,7 +62,6 @@ interface PokeApiService {
         @Path("id") id: Int,
         @Body body: UpdatePokemonRequest
     ): DataResponse<PokemonDto>
-
     @DELETE("pokemons/{id}")
     suspend fun deletePokemon(
         @Path("id") id: Int
