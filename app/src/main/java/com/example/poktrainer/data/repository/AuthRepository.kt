@@ -3,9 +3,10 @@ package com.example.poktrainer.data.repository
 import com.example.poktrainer.data.ApiResult
 import com.example.poktrainer.data.local.TokenManager
 import com.example.poktrainer.data.remote.PokeApiService
-import com.example.poktrainer.data.remote.dto.RegisterRequest
 import com.example.poktrainer.data.remote.dto.LoginRequest
+import com.example.poktrainer.data.remote.dto.RegisterRequest
 import com.example.poktrainer.data.remote.dto.TrainerDto
+import com.example.poktrainer.data.safeApiCall
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.map
 
@@ -20,9 +21,7 @@ class AuthRepository(
         email: String,
         password: String
     ): ApiResult<TrainerDto> {
-
         val result = safeApiCall {
-
             api.login(LoginRequest(email, password))
         }
 
@@ -42,7 +41,6 @@ class AuthRepository(
     suspend fun register(
         request: RegisterRequest
     ): ApiResult<TrainerDto> {
-
         val result = safeApiCall {
             api.register(request)
         }
