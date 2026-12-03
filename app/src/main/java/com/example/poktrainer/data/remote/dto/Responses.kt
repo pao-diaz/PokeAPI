@@ -1,5 +1,4 @@
 package com.example.poktrainer.data.remote.dto
-
 import com.google.gson.annotations.SerializedName
 data class TrainerDto(
     val id: Int,
@@ -26,7 +25,6 @@ data class PokemonDto(
             .map { it.trim() }
             .filter { it.isNotEmpty() }
 }
-
 data class AuthResponse(
     val trainer: TrainerDto,
     @SerializedName("access_token")
@@ -35,28 +33,13 @@ data class AuthResponse(
     val tokenType: String
 )
 
-data class DataResponse<T>(
-    val data: T
-)
+data class DataResponse<T>(val data: T)
+data class PageResponse<T>(val data: List<T>, val meta: PageMeta)
 
-data class PageResponse<T>(
-    val data: List<T>,
-    val meta: PageMeta
-)
+data class PageMeta(@SerializedName("current_page") val currentPage: Int,
+    @SerializedName("last_page") val lastPage: Int,
+    val total: Int)
 
-data class PageMeta(
-    @SerializedName("current_page")
-    val currentPage: Int,
-    @SerializedName("last_page")
-    val lastPage: Int,
-    val total: Int
-)
+data class MessageResponse(val message: String)
 
-data class MessageResponse(
-    val message: String
-)
-
-data class ApiErrorResponse(
-    val message: String,
-    val errors: Map<String, List<String>>? = null
-)
+data class ApiErrorResponse(val message: String, val errors: Map<String, List<String>>? = null)

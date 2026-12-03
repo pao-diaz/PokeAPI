@@ -23,7 +23,6 @@ android {
                 "\"https://pokeapi.uttics.com/api/\""
             )
         }
-
         release {
             buildConfigField(
                 "String",
@@ -33,13 +32,11 @@ android {
             isMinifyEnabled = false
         }
     }
-
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_17
         targetCompatibility = JavaVersion.VERSION_17
     }
 }
-
 kotlin {
     compilerOptions {
         jvmTarget.set(
@@ -47,7 +44,6 @@ kotlin {
         )
     }
 }
-
 dependencies {
     implementation(platform(libs.androidx.compose.bom))
     implementation("androidx.compose.ui:ui")
