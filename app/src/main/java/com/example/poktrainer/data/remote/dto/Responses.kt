@@ -1,7 +1,6 @@
 package com.example.poktrainer.data.remote.dto
 
 import com.google.gson.annotations.SerializedName
-
 data class TrainerDto(
     val id: Int,
     val name: String,
@@ -11,7 +10,6 @@ data class TrainerDto(
     val pokemonCount: Int? = null,
     val pokemon: List<PokemonDto>? = null
 )
-
 data class PokemonDto(
     val id: Int,
     @SerializedName("user_id")

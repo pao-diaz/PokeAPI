@@ -1,6 +1,4 @@
 package com.example.poktrainer.data.remote
-
-
 import com.example.poktrainer.BuildConfig
 import com.example.poktrainer.data.local.TokenManager
 import okhttp3.OkHttpClient
@@ -8,13 +6,9 @@ import okhttp3.logging.HttpLoggingInterceptor
 import retrofit2.Retrofit
 import retrofit2.converter.gson.GsonConverterFactory
 import java.util.concurrent.TimeUnit
-
 object NetworkModule {
-
     private val BASE_URL = BuildConfig.BASE_URL
-
     fun createApi(tokenManager: TokenManager): PokeApiService {
-
         val logging = HttpLoggingInterceptor().apply {
             level = if (BuildConfig.DEBUG) {
                 HttpLoggingInterceptor.Level.BODY
@@ -22,14 +16,12 @@ object NetworkModule {
                 HttpLoggingInterceptor.Level.NONE
             }
         }
-
         val client = OkHttpClient.Builder()
             .addInterceptor(AuthInterceptor(tokenManager))
             .addInterceptor(logging)
             .connectTimeout(15, TimeUnit.SECONDS)
             .readTimeout(15, TimeUnit.SECONDS)
             .build()
-
         return Retrofit.Builder()
             .baseUrl(BASE_URL)
             .client(client)

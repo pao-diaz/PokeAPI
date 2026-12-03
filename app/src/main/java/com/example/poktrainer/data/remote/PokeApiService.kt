@@ -56,7 +56,6 @@ interface PokeApiService {
     suspend fun getPokemon(
         @Path("id") id: Int
     ): DataResponse<PokemonDto>
-
     @PATCH("pokemons/{id}")
     suspend fun updatePokemon(
         @Path("id") id: Int,
