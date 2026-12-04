@@ -33,7 +33,7 @@ fun SplashScreen(c: AppContainer, onResult: (Boolean) -> Unit) {
     }
     Box(Modifier.fillMaxSize(), contentAlignment = Alignment.Center) {
         Column(horizontalAlignment = Alignment.CenterHorizontally) {
-            Pokeball(Modifier, 120.dp)
+            Pokeball(diameter = 120.dp)
             Spacer(Modifier.height(16.dp))
             Text("PokéTrainer", style = MaterialTheme.typography.headlineLarge)
             Text("Tu aventura comienza aquí")
@@ -86,7 +86,7 @@ fun RegisterScreen(c: AppContainer, onBack: () -> Unit, onRegistered: () -> Unit
 @Composable
 private fun AuthLayout(title: String, content: @Composable ColumnScope.() -> Unit) {
     Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(24.dp), verticalArrangement = Arrangement.Center, horizontalAlignment = Alignment.CenterHorizontally) {
-        Pokeball(size = 88.dp)
+        Pokeball()
         Spacer(Modifier.height(12.dp))
         Text("PokéTrainer", style = MaterialTheme.typography.headlineLarge)
         Text(title, style = MaterialTheme.typography.titleLarge)

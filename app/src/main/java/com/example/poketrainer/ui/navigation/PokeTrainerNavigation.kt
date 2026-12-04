@@ -1,20 +1,31 @@
 package com.example.poketrainer.ui.navigation
 
-import androidx.compose.foundation.layout.*
-import androidx.compose.material3.*
-import androidx.compose.runtime.*
+import androidx.compose.foundation.layout.padding
+import androidx.compose.material3.NavigationBar
+import androidx.compose.material3.NavigationBarItem
+import androidx.compose.material3.Scaffold
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.remember
 import androidx.compose.ui.Modifier
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
-import androidx.navigation3.runtime.*
-import androidx.navigation3.ui.NavDisplay
 import androidx.lifecycle.viewmodel.navigation3.rememberViewModelStoreNavEntryDecorator
-import androidx.navigation3.ui.rememberSaveableStateHolderNavEntryDecorator
+import androidx.navigation3.runtime.entryProvider
+import androidx.navigation3.runtime.rememberNavBackStack
+import androidx.navigation3.runtime.rememberSaveableStateHolderNavEntryDecorator
+import androidx.navigation3.ui.NavDisplay
 import com.example.poketrainer.di.AppContainer
-import com.example.poketrainer.ui.screens.*
-import com.example.poketrainer.ui.screens.auth.*
-import com.example.poketrainer.ui.screens.pokemon.*
-import com.example.poketrainer.ui.screens.trainers.*
-import com.example.poketrainer.ui.screens.profile.*
+import com.example.poketrainer.ui.screens.auth.LoginScreen
+import com.example.poketrainer.ui.screens.auth.RegisterScreen
+import com.example.poketrainer.ui.screens.auth.SplashScreen
+import com.example.poketrainer.ui.screens.pokemon.PokemonDetailScreen
+import com.example.poketrainer.ui.screens.pokemon.PokemonFormScreen
+import com.example.poketrainer.ui.screens.pokemon.PokemonListScreen
+import com.example.poketrainer.ui.screens.profile.ProfileScreen
+import com.example.poketrainer.ui.screens.trainers.TrainerDetailScreen
+import com.example.poketrainer.ui.screens.trainers.TrainersScreen
 
 @Composable
 fun PokeTrainerNavigation(container: AppContainer) {
