@@ -1,3 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">PokéTrainer</string>
+    <string name="app_tagline">Atrápalos, entrénalos, compártelos</string>
+
+    <string name="nav_team">Mi equipo</string>
+    <string name="nav_trainers">Entrenadores</string>
+    <string name="nav_profile">Perfil</string>
+
+    <string name="action_retry">Reintentar</string>
+    <string name="action_back">Volver</string>
+    <string name="action_cancel">Cancelar</string>
+    <string name="action_save">Guardar cambios</string>
+    <string name="action_capture">Capturar</string>
+    <string name="action_release">Liberar</string>
+    <string name="action_edit">Editar</string>
+
+    <string name="login_title">¡Bienvenido, entrenador!</string>
+    <string name="login_subtitle">Inicia sesión para ver tu equipo</string>
+    <string name="login_button">Iniciar sesión</string>
+    <string name="register_title">Crear cuenta</string>
+    <string name="register_button">Crear cuenta</string>
+    <string name="logout_button">Cerrar sesión</string>
+    <string name="delete_account">Eliminar mi cuenta</string>
 </resources>

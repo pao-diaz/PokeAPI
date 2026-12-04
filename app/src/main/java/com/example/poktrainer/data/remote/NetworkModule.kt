@@ -1,4 +1,5 @@
 package com.example.poktrainer.data.remote
+import com.example.poketrainer.data.remote.dto.PokeApiService
 import com.example.poktrainer.BuildConfig
 import com.example.poktrainer.data.local.TokenManager
 import okhttp3.OkHttpClient
