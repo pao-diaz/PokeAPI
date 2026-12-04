@@ -3,41 +3,29 @@ import android.os.Bundle
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
-import androidx.compose.foundation.layout.fillMaxSize
-import androidx.compose.foundation.layout.padding
-import androidx.compose.material3.Scaffold
-import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
-import androidx.compose.ui.Modifier
 import androidx.compose.ui.tooling.preview.Preview
-import com.example.poktrainer.ui.theme.PokéTrainerTheme
+import com.example.poktrainer.ui.navigation.PokeTrainerNavigation
+import com.example.poktrainer.ui.screens.splash.splash.SplashContent
+import com.example.poktrainer.ui.theme.PokeTrainerTheme
+
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
+        val container = (application as PokeTrainerApp).container
         setContent {
-            PokéTrainerTheme {
-                Scaffold(modifier = Modifier.fillMaxSize()) { innerPadding ->
-                    Greeting(
-                        name = "Android",
-                        modifier = Modifier.padding(innerPadding)
-                    )
-                }
+            PokeTrainerTheme {
+                PokeTrainerNavigation(container)
             }
         }
     }
 }
+
+@Preview(showBackground = true, showSystemUi = true)
 @Composable
-fun Greeting(name: String, modifier: Modifier = Modifier) {
-    Text(
-        text = "Hello $name!",
-        modifier = modifier
-    )
-}
-@Preview(showBackground = true)
-@Composable
-fun GreetingPreview() {
-    PokéTrainerTheme {
-        Greeting("Android")
+fun MainActivityPreview() {
+    PokeTrainerTheme {
+        SplashContent()
     }
 }

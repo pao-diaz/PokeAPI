@@ -1,4 +1,6 @@
 package com.example.poktrainer.ui.screens.splash.splash
+import com.example.poktrainer.ui.Components.PokeballIcon
+
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.shape.CircleShape
@@ -20,7 +22,6 @@ import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.lifecycle.viewmodel.compose.viewModel
 import com.example.poktrainer.R
-import com.example.poktrainer.ui.components.PokeballIcon
 import com.example.poktrainer.ui.theme.PokeTrainerTheme
 
 @Composable
