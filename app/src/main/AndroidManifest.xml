@@ -7,7 +7,7 @@
         android:allowBackup="true"
         android:label="PokéTrainer"
         android:supportsRtl="true"
-        android:theme="@style/Theme.PokeTrainer">
+        android:theme="@style/Theme.PokTrainer">
         <activity
             android:name=".MainActivity"
             android:exported="true"

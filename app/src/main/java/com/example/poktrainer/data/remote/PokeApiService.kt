@@ -1,73 +1,30 @@
 package com.example.poktrainer.data.remote
 
-import com.example.poktrainer.data.remote.dto.*
+import com.example.poktrainer.data.remote.dto.LoginRequest
+import com.example.poktrainer.data.remote.dto.LoginResponse
+import com.example.poktrainer.data.remote.dto.PokemonResponse
+import com.example.poktrainer.data.remote.dto.RegisterRequest
+import com.example.poktrainer.data.remote.dto.TrainerResponse
 import retrofit2.http.Body
-import retrofit2.http.DELETE
 import retrofit2.http.GET
-import retrofit2.http.PATCH
 import retrofit2.http.POST
 import retrofit2.http.Path
-import retrofit2.http.Query
 
 interface PokeApiService {
+    @POST("auth/login")
+    suspend fun login(@Body body: LoginRequest): LoginResponse
 
-    @POST("register")
-    suspend fun register(
-        @Body body: RegisterRequest
-    ): AuthResponse
+    @POST("auth/register")
+    suspend fun register(@Body body: RegisterRequest): LoginResponse
 
-    @POST("login")
-    suspend fun login(
-        @Body body: LoginRequest
-    ): AuthResponse
+    @GET("pokemon")
+    suspend fun getPokemonList(): List<PokemonResponse>
 
-    @POST("logout")
-    suspend fun logout(): MessageResponse
-
+    @GET("pokemon/{id}")
+    suspend fun getPokemonById(@Path("id") id: Int): PokemonResponse
     @GET("trainers")
-    suspend fun getTrainers(
-        @Query("page") page: Int = 1
-    ): PageResponse<TrainerDto>
+    suspend fun getTrainers(): List<TrainerResponse>
 
-    @GET("trainers/{id}")
-    suspend fun getTrainer(
-        @Path("id") id: Int
-    ): DataResponse<TrainerDto>
-
-    @PATCH("trainers/{id}")
-    suspend fun updateTrainer(
-        @Path("id") id: Int,
-        @Body body: UpdateTrainerRequest
-    ): DataResponse<TrainerDto>
-
-    @DELETE("trainers/{id}")
-    suspend fun deleteTrainer(
-        @Path("id") id: Int
-    ): MessageResponse
-
-    @GET("pokemons")
-    suspend fun getMyPokemon(
-        @Query("page") page: Int = 1
-    ): PageResponse<PokemonDto>
-
-    @POST("pokemons")
-    suspend fun createPokemon(
-        @Body body: StorePokemonRequest
-    ): DataResponse<PokemonDto>
-
-    @GET("pokemons/{id}")
-    suspend fun getPokemon(
-        @Path("id") id: Int
-    ): DataResponse<PokemonDto>
-
-    @PATCH("pokemons/{id}")
-    suspend fun updatePokemon(
-        @Path("id") id: Int,
-        @Body body: UpdatePokemonRequest
-    ): DataResponse<PokemonDto>
-
-    @DELETE("pokemons/{id}")
-    suspend fun deletePokemon(
-        @Path("id") id: Int
-    ): MessageResponse
+    @GET("profile")
+    suspend fun getProfile(): TrainerResponse
 }
