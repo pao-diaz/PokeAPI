@@ -6,12 +6,9 @@ import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
 import com.example.poketrainer.ui.navigation.PokeTrainerNavigation
 import com.example.poketrainer.ui.theme.PokeTrainerTheme
-
 class MainActivity : ComponentActivity() {
-    override fun onCreate(savedInstanceState: Bundle?) {
-        super.onCreate(savedInstanceState)
+    override fun onCreate(savedInstanceState: Bundle?) { super.onCreate(savedInstanceState)
         enableEdgeToEdge()
         val container = (application as PokeTrainerApp).container
-        setContent { PokeTrainerTheme { PokeTrainerNavigation(container) } }
-    }
+        setContent { PokeTrainerTheme { PokeTrainerNavigation(container) } } }
 }
